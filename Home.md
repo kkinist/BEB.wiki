@@ -1,5 +1,8 @@
 Welcome to the BEB wiki!
 
 8/18/16 Builder works for H2O and CH4
+
 9/23/16 Re-do it. I want only one expensive computation per file, to aid in queuing the jobs. 
 
+9/26/16 New version writes 9 or 10 (with ECP) .gjf files; works for H2O.  This is representative
+of the most common molecules, so now work on parser for this case. 
