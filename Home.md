@@ -4,5 +4,7 @@ Welcome to the BEB wiki!
 
 9/23/16 Re-do it. I want only one expensive computation per file, to aid in queuing the jobs. 
 
-9/26/16 New version writes 9 or 10 (with ECP) .gjf files; works for H2O.  This is representative
+9/26/16 New builder writes 9 or 10 (with ECP) .gjf files; works for H2O.  This is representative
 of the most common molecules, so now work on parser for this case. 
+
+11/1/16 Parser working for H2O. Open-shell molecules probably will not work. 
