@@ -8,4 +8,4 @@ Welcome to the BEB wiki!
 of the most common molecules, so now work on parser for this case. 
 
 11/1/16 Parser working for H2O. Open-shell molecules probably will not work. <br>
-11/2/16 Parser working for NO2. 
+11/2/16 Parser working for NO2. Also handle missing CCSD(T), EPT files. 
