@@ -7,5 +7,5 @@ Welcome to the BEB wiki!
 9/26/16 New builder writes 9 or 10 (with ECP) .gjf files; works for H2O.  This is representative
 of the most common molecules, so now work on parser for this case. 
 
-11/1/16 Parser working for H2O. Open-shell molecules probably will not work. 
+11/1/16 Parser working for H2O. Open-shell molecules probably will not work. <br>
 11/2/16 Parser working for NO2. 
