@@ -12,3 +12,5 @@ of the most common molecules, so now work on parser for this case.
 11/2/16 Parser working for NO2. Also handle missing CCSD(T), EPT files. 
 
 11/3/16 Parser looks good for O2 without further change. 
+
+11/21/16 Parser working for Zn(C2H5)2, including ECP 3d special case. 
