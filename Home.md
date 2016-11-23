@@ -14,3 +14,5 @@ of the most common molecules, so now work on parser for this case.
 11/3/16 Parser looks good for O2 without further change. 
 
 11/21/16 Parser working for Zn(C2H5)2, including ECP 3d special case. 
+
+11/23/16 All working for GaCl.
