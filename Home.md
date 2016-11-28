@@ -16,3 +16,5 @@ of the most common molecules, so now work on parser for this case.
 11/21/16 Parser working for Zn(C2H5)2, including ECP 3d special case. 
 
 11/23/16 All working for GaCl.
+
+11/28/16 Fixed bug in GaCl case where both atoms were getting the same exponent for the added d-function.
