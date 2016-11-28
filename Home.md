@@ -17,4 +17,4 @@ of the most common molecules, so now work on parser for this case.
 
 11/23/16 All working for GaCl.
 
-11/28/16 Fixed bug in GaCl case where both atoms were getting the same exponent for the added d-function. Also add warning if basis-set file 't_plusd.gbs' is not found. But it's only a problem if the file is not found when Gaussian runs. Locating this file will have to be part of the software installation. 
+11/28/16 Fixed bug in GaCl case where both atoms were getting the same exponent for the added d-function. Also add warning if basis-set file 't_plusd.gbs' is not found. But it's only a problem if the file is not found when Gaussian runs. Locating this file will have to be part of the software installation. Note (in manual) that another special n>2 case is when core orbitals have n>2, because they are missing from the ECP calculation so the all-electron results must be used. 
